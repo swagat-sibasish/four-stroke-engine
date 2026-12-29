@@ -1,0 +1,18 @@
+# Local development helpers (not part of the published site)
+/tools/
+/serve.py
+
+# Python / generated files
+__pycache__/
+*.py[cod]
+
+# Secrets and local environment overrides
+.env
+.env.*
+!.env.example
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
